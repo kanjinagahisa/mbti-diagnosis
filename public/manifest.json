@@ -1,0 +1,20 @@
+{
+  "name": "MBTI診断（日本語版）",
+  "short_name": "MBTI診断",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#825cf7",
+  "icons": [
+    {
+      "src": "/icon-mbti.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-mbti.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+0 verbose cli /opt/homebrew/Cellar/node/24.9.0/bin/node /opt/homebrew/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@11.6.0
+2 info using node@v24.9.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/kanji/Downloads/MBTI診断/.npmrc
+5 silly config load:file:/opt/homebrew/etc/npmrc
+6 verbose title npm exec degit vitejs/vite/packages/create-vite/template-react-ts .
+7 verbose argv "exec" "--yes" "--" "degit" "vitejs/vite/packages/create-vite/template-react-ts" "."
+8 verbose logfile logs-max:10 dir:/Users/kanji/Downloads/MBTI診断/.npm/_logs/2025-11-14T09_28_54_328Z-
+9 verbose logfile /Users/kanji/Downloads/MBTI診断/.npm/_logs/2025-11-14T09_28_54_328Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+12 http fetch GET 200 https://registry.npmjs.org/degit 113ms (cache miss)
+13 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+14 http fetch GET 200 https://registry.npmjs.org/npm 174ms
+15 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+16 silly idealTree buildDeps
+17 silly fetch manifest degit@2.8.4
+18 silly packumentCache full:https://registry.npmjs.org/degit cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/degit 58ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/degit set size:undefined disposed:false
+21 silly placeDep ROOT degit@2.8.4 OK for:  want: 2.8.4
+22 silly reify moves {}
+23 silly audit bulk request { degit: [ '2.8.4' ] }
+24 http cache degit@https://registry.npmjs.org/degit/-/degit-2.8.4.tgz 0ms (cache hit)
+25 silly tarball no local data for degit@https://registry.npmjs.org/degit/-/degit-2.8.4.tgz. Extracting by manifest.
+26 http fetch GET 200 https://registry.npmjs.org/degit/-/degit-2.8.4.tgz 101ms (cache miss)
+27 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 178ms
+28 silly audit report {}
+29 verbose cwd /Users/kanji/Downloads/MBTI診断
+30 verbose os Darwin 24.6.0
+31 verbose node v24.9.0
+32 verbose npm  v11.6.0
+33 notice
+33 notice New patch version of npm available! 11.6.0 -> 11.6.2
+33 notice Changelog: https://github.com/npm/cli/releases/tag/v11.6.2
+33 notice To update run: npm install -g npm@11.6.2
+33 notice  { force: true, Symbol(proc-log.meta): true }
+34 verbose exit 1
+35 verbose code 1
